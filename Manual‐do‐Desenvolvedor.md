@@ -4,11 +4,9 @@ O botão flutuante do WhatsApp foi implementado para permitir contato rápido co
 
 ## Configuração
 
-O link utilizado segue o padrão da API do WhatsApp: https://wa.me/(48) 0000-0000
+O link utilizado segue o padrão da API do WhatsApp: (48) 0000-0000
 
 ## Exemplo utilizado no projeto 
-
-https://wa.me/5527997904554
 
 55 → código do Brasil
 
